@@ -1,0 +1,23 @@
+【腾讯应用宝 & 工信部 APP 备案核心参数】
+
+应用名称：无线充电时钟效果
+应用包名（Package Name）：com.wujingfeng.carstandby
+应用运营方 / 研发方 / 声明主体：吴境峰
+联系邮箱：13351677@qq.com
+版本名称 / 版本号：2.4.0 (versionCode = 8)
+
+【正式签名证书指纹（对应 app/keystore/release.jks）】
+MD5（32位小写，腾讯开放平台/微信常用）：394d8de82b5c19af6980cce6e71233d0
+MD5（冒号大写）：39:4D:8D:E8:2B:5C:19:AF:69:80:CC:E6:E7:12:33:D0
+SHA-1（工信部 APP 备案必填）：AE:F8:BD:7D:1A:22:A9:1E:10:CC:AD:7A:9C:6C:95:1A:AD:32:52:AE
+SHA-1（无冒号小写）：aef8bd7d1a22a91e10ccad7a9c6c951aad3252ae
+SHA-256：E4:26:75:56:06:35:3E:D7:4D:1D:0C:30:B7:5B:23:F2:26:14:46:F5:11:E8:CD:86:6E:9C:AC:1E:53:4C:A6:56
+
+【签名公钥（工信部 APP 备案“公钥”字段可直接复制下方内容，去掉首尾注释或按接入商要求粘贴）】
+MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsLGRj+40K4yiqCOrAPDC
+lcyIzApQfqezZkVYvKCYsepcT+3NSVjmSVvyPU45B0VNn+WNZnFg8I1MzLjzHkdd
+X991SoH7yvyS5qdFqiYou9TJKt/jZH+27GiaQN2xHdW8ARqdU+P6SR29jziCcmU2
+egizelbMbF1nZ2qxgb29H3DZz4G4ORmn1focOfB3lvzQQsK45Tdj5QyBLFwWxYpV
+R188HEJ3aUWcyuZ+47am1tgDX/6W2exElcVb4aUkdmpnK49EHyQk+7AbPaBP85AW
+eWJFhV7nK4eCQNHx+4Qqm9rl6Peg7ttXEpA+8iNNDMubN/ChersfHelUsSqzZ+gH
+7wIDAQAB

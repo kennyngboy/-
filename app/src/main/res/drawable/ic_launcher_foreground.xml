@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 横屏圆角边框 -->
+    <path
+        android:fillColor="#1A1D26"
+        android:strokeColor="#FF9F0A"
+        android:strokeWidth="2.6"
+        android:pathData="M24,35 L84,35 A7,7 0 0,1 91,42 L91,66 A7,7 0 0,1 84,73 L24,73 A7,7 0 0,1 17,66 L17,42 A7,7 0 0,1 24,35 Z" />
+    <!-- 左侧白色时钟示意 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26,46h7v16h-7z M37,46h11v4h-11z M37,52h11v4h-11z M37,58h11v4h-11z M44,46h4v8h-4z M37,54h4v8h-4z" />
+    <!-- 右侧日历红色圆点 -->
+    <path
+        android:fillColor="#FF3B30"
+        android:pathData="M72,54m-9,0a9,9 0 1,1 18,0a9,9 0 1,1 -18,0" />
+    <!-- 无线闪充闪电 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M73,48 L68,55 L72,55 L71,60 L76,53 L72,53 Z" />
+</vector>
